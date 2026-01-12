@@ -1,0 +1,23 @@
+# Environnement
+venv/
+__pycache__/
+*.pyc
+
+# Données
+data/
+*.parquet
+*.npz
+*.csv
+
+# Modèles
+models/
+*.joblib
+*.keras
+*.h5
+
+# Streamlit / cache
+.streamlit/
+.ipynb_checkpoints/
+
+# Logs
+*.log
