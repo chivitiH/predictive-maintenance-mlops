@@ -203,5 +203,3 @@ Ce projet démontre :
 * un **pipeline MLOps complet**,
 * des choix de modèles **fondés sur les résultats**,
 * une séparation claire entre **ML, orchestration et visualisation**.
-
-Il est conçu comme un **projet de niveau Machine Learning Engineer confirmé**.
